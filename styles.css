@@ -1,0 +1,140 @@
+/*/ Importar fonte/*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+/*/ Estilo global/*/
+body {
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #16213e;
+}
+
+
+/*/ Estilo da logo/*/
+.logo{
+    font-family: 'Inter', sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+    margin: 0px 20px
+}
+
+/*/ Estilização dos Links e botões/*/
+li, a, button{
+    font-family: 'Inter', sans-serif;
+    font-size: 24px;
+    color: #fff;
+    text-decoration: none;
+    list-style: none;
+    display: inline-block;
+    gap: 30px
+    
+}
+
+/*/ Centralização /*/
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 15px;
+    background-color: #0a0f1b;
+}
+
+.nav-links{
+    display: flex;
+    gap: 30px;
+}
+
+/*/ Hover dos links/*/
+
+.nav-links li a:hover{
+    color: #6D071A;
+}
+
+/*/ Estilização do botão/*/
+button {
+    background-color: #8B1E3F;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+/*/ Hover do botão/*/
+
+button:hover {
+    background-color: #6D071A;
+}
+
+/*/ Hero /*/
+
+.hero {
+    font-family: 'Inter', sans-serif;
+    padding: 50px 20px;
+    text-align: center;
+    color: #fff;
+
+    h2 {
+        font-size: 72px;
+        margin-bottom: 20px;
+    }
+    p{
+        font-size: 18px;
+        max-width: 800px;
+        margin: 0 auto;
+    }
+    background-image:url('hero.jpg');
+    background-size: cover;
+    background-position: center;
+}   
+
+/*/ Split Screen /*/
+
+body, html {
+    height: 100%;
+    margin: 0;
+}
+
+.split-screen {
+    display: flex;
+    height: 100%;
+}
+
+.left, .right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+      background-color: #0a0f1b;
+
+}
+
+.left {
+    color: #fff;
+    h3 {
+        font-size: 36px;
+        margin-bottom: 20px;
+    }
+    p{
+        font-size: 18px
+    }
+}
+
+.foto-do-et {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/*/ Footer /*/
+
+footer {
+    background-color: #0a0f1b;
+    color: #fff;
+    text-align: center;
+    padding: 20px 10px;
+}
